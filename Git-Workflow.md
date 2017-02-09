@@ -20,12 +20,13 @@
 - Checkout a new branch starting from my upstream cannonical branch.  `git checkout -b my-new-awesome-branch upstream/master`
 - If you don't do a git remote update here you will get a stale copy of the commit history.
 
+## How do I get my code onto github?
+- `git push yourname`
+
 ## I need to get updates that are in the main or upstream master branch into my branch. Also known as rebasing!
 - `git remote update`
 - `git rebase upstream/master`
 - You may encounter merge conflict.  Resolve them 1 by 1. 
-
-
 
 ## How the heck do I resolve a merge conflict
 
