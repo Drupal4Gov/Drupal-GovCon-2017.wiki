@@ -1,0 +1,34 @@
+## Remote Vs Local Repos
+## Setup
+
+## Naming up git remotes.  Origin will decieve lie and betray you.  You can't trust it.
+- When you start working with a repo do a git remote -v 
+- if any of your remotes are origin then we insist on renaming. 
+- Why?  Because origin is always the first thing you clone from so it's ambiguous.  We want to be precise and remove opportunity for confusion. 
+- If your origin corresponds to your personal fork on github then do a `git remote rename origin yourname` 
+- If your origin corresponds to the main project repository then do a `git remote rename origin upstream` 
+
+
+## I want my local version of git to know about all the updates that have happened in all the other remotes
+- `git remote update`
+- note this command does not make any changes to you current branch or any other local branches.
+- This updates the records irrespective of your current branch.
+- Its like going to the library and getting and updated version of the card-catalogue.  None of the books have changed but maybe there are new books(branches) or new issues of a magazine (ie commits)
+
+## I want to start a new branch
+- Start by getting the latest info from all the other remote repos `git remote update`.  
+- Checkout a new branch starting from my upstream cannonical branch.  `git checkout -b my-new-awesome-branch upstream/master`
+- If you don't do a git remote update here you will get a stale copy of the commit history.
+
+## I need to get updates that are in the main or upstream master branch into my branch. Also known as rebasing!
+- `git remote update`
+- `git rebase upstream/master`
+- You may encounter merge conflict.  Resolve them 1 by 1. 
+
+
+
+## How the heck do I resolve a merge conflict
+
+
+
+
