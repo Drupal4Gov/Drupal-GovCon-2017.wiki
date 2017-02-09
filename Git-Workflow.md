@@ -30,6 +30,13 @@
 
 ## How the heck do I resolve a merge conflict
 
+## Interactive Rebasing:  I need a Delorean so I can go back in time and fix a commit in my branch. 
+-  you can do this 
+
+### I have a commit in my PR that I want to get rid of how do I?
+
+### How do I smash commits together
+
 
 
 
