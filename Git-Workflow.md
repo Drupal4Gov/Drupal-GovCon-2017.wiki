@@ -42,3 +42,5 @@
 ### Other things (organize later...?)
 - If you aren't using the "OOTB" vm thing, you'll need to override the drush aliases -- but that's okay, copy drush/site-aliases/example.local.aliases.drushrc.php and put your overrides in the new file, local.aliases.drushrc.php.
 - origin == your fork<br>upstream == source that you forked from
+  - Because, you're not going to push your branches to the govcon repo, you're going to push them to your own fork, and then submit a PR :)
+  - BUT, you do want to be able to grab things down FROM the govcon repo (thus, upstream).
