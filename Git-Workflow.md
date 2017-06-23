@@ -29,16 +29,16 @@
 - You may encounter merge conflict.  Resolve them 1 by 1. 
 
 ## Pull request (PR) review
-- If reviewing PR 380, for example, go to the PR in GitHub -- in the right sidebar, add yourself as a Reviewer.
-- Then, review!  Specifically, run the following:
-    git remote update
-    git pr upstream 380
-    blt local:refresh
-    cd docroot [if applicable]
-    drush cim
-- Then, poke around / review / whatever...
-- Then, back on the PR in GitHub, at the top in a yellow box you'll see a green button to "Add your review" -- if you don't see it, you may need to refresh the page.
-- Aaaand, proceed however is appropriate for the circumstances :)
+* If reviewing PR 380, for example, go to the PR in GitHub -- in the right sidebar, add yourself as a Reviewer.
+* Then, get yourself set up for reviewing -- specifically, run the following:  
+    `git remote update`  
+    `git pr upstream 380`  
+    `blt local:refresh`  
+    `cd docroot` [if applicable]  
+    `drush cim`  
+* Poke around / review / whatever...
+* Then, back on the PR in GitHub, at the top in a yellow box you'll see a green button to "Add your review" -- if you don't see it, you may need to refresh the page.
+* Aaaand, proceed however is appropriate for the circumstances :)
 
 ## How the heck do I resolve a merge conflict
 
